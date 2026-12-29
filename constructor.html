@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D-конструктор вентиляции — онлайн-расчёт воздухообмена, установки и бюджета | СПБ А2</title>
+<meta name="description" content="Онлайн 3D-конструктор вентиляции СПБ А2: выберите тип объекта, задайте помещения и систему — получите воздухообмен, подбор установки и сечений воздуховодов, бюджет «под ключ», окупаемость рекуперации и интерактивную 3D-модель.">
+<meta name="theme-color" content="#070c16">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="СПБ А2">
+<meta property="og:title" content="3D-конструктор вентиляции — онлайн-расчёт воздухообмена, установки и бюджета | СПБ А2">
+<meta property="og:description" content="Онлайн 3D-конструктор вентиляции СПБ А2: выберите тип объекта, задайте помещения и систему — получите воздухообмен, подбор установки и сечений воздуховодов, бюджет «под ключ», окупаемость рекуперации и интерактивную 3D-модель.">
+<meta property="og:image" content="assets/img/projects/p4.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/vent3d.css">
+<link rel="stylesheet" href="assets/css/constructor.css">
+<noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="page-ctor" id="top">
+<a class="skip-link" href="#ctorPanel">Перейти к параметрам расчёта</a>
+<header class="site-header site-header--app">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="СПБ А2 — на главную"><span class="logo-mark" aria-hidden="true">А2</span><span class="logo-text"><strong>СПБ А2</strong><em>строительно-проектное бюро</em></span></a>
+    <nav class="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="services.html">Услуги</a><a class="is-active" href="constructor.html" aria-current="page"><span class="nav-dot"></span>3D-конструктор</a><a href="projects.html">Проекты</a><a href="about.html">О бюро</a><a href="contacts.html">Контакты</a></nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+78122431751">+7 (812) 243-17-51</a>
+      <a class="btn btn--primary btn--sm header-cta" href="index.html#contact">Оставить заявку</a>
+      <button class="burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu" aria-label="Мобильное меню">
+  <nav class="mobile-menu__nav"><a href="index.html">Главная<span>01</span></a><a href="services.html">Услуги<span>02</span></a><a href="constructor.html" aria-current="page">3D-конструктор<span>03</span></a><a href="projects.html">Проекты<span>04</span></a><a href="about.html">О бюро<span>05</span></a><a href="contacts.html">Контакты<span>06</span></a></nav>
+  <div class="mobile-menu__foot">
+    <a href="tel:+78122431751">+7 (812) 243-17-51</a>
+    <a href="mailto:info@spba2.ru">info@spba2.ru</a>
+    <a class="btn btn--primary btn--lg" href="index.html#contact">Оставить заявку</a>
+  </div>
+</div>
+<main class="ctor" id="main">
+  <div class="ctor-panel" id="ctorPanel">
+    <div class="ctor-panel__scroll">
+
+      <section class="panel-step" aria-labelledby="stepObject">
+        <div class="panel-step__head"><span class="step-num">01</span><h2 id="stepObject">Тип объекта</h2></div>
+        <div class="object-grid" role="group" aria-label="Тип объекта">
+          <button class="object-btn is-active" type="button" data-object="apartment" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3v-9Z"/></svg><span>Квартира</span></button><button class="object-btn" type="button" data-object="office" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5v2M3 13h18"/></svg><span>Офис</span></button><button class="object-btn" type="button" data-object="cafe" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z"/><path d="M17 9h1.5a2.5 2.5 0 0 1 0 5H17M8 3v2M12 3v2"/></svg><span>Кафе / ресторан</span></button><button class="object-btn" type="button" data-object="shop" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg><span>Магазин</span></button><button class="object-btn" type="button" data-object="production" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l5 3V10l5 3V10l5 3V6l3 2v13H3Z"/><path d="M7 17h2M12 17h2M17 17h1"/></svg><span>Производство</span></button><button class="object-btn" type="button" data-object="medical" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3Z"/></svg><span>Клиника</span></button><button class="object-btn" type="button" data-object="gym" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 8v8M17.5 8v8M3.5 10v4M20.5 10v4M6.5 12h11"/></svg><span>Фитнес-клуб</span></button>
+        </div>
+        <p class="panel-hint" id="objectHint">Жилое помещение: приток в жилые комнаты, вытяжка из кухни, санузла и гардеробной.</p>
+      </section>
+
+      <section class="panel-step" aria-labelledby="stepRooms">
+        <div class="panel-step__head"><span class="step-num">02</span><h2 id="stepRooms">Помещения</h2><span class="panel-meta">до 24 помещений</span></div>
+        <div class="rooms" id="roomsBox"></div>
+        <div class="rooms-foot">
+          <button class="btn-add" type="button" id="addRoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Добавить помещение</span></button>
+          <label class="height-field" for="ctorHeight"><span>Высота потолка</span><span class="num-input"><input id="ctorHeight" type="text" inputmode="decimal" value="2,8" autocomplete="off" aria-label="Высота потолка, м"><span>м</span></span></label>
+        </div>
+      </section>
+
+      <section class="panel-step" aria-labelledby="stepSystem">
+        <div class="panel-step__head"><span class="step-num">03</span><h2 id="stepSystem">Система вентиляции</h2></div>
+        <div class="system-grid" role="group" aria-label="Тип системы вентиляции">
+          <button class="system-btn is-active" type="button" data-system="recovery" aria-pressed="true"><b>ПВУ с рекуперацией</b><small>приток + вытяжка · возврат до 80 % тепла</small></button><button class="system-btn" type="button" data-system="pv" aria-pressed="false"><b>ПВУ без рекуперации</b><small>приток + вытяжка · дешевле в закупке</small></button><button class="system-btn" type="button" data-system="supply" aria-pressed="false"><b>Только приточная</b><small>приток · вытяжка — естественным перетоком</small></button><button class="system-btn" type="button" data-system="exhaust" aria-pressed="false"><b>Только вытяжная</b><small>вытяжка · приток — через приточные клапаны</small></button>
+        </div>
+        <div class="speed-row">
+          <label for="ctorSpeed">Скорость в магистрали</label>
+          <input id="ctorSpeed" type="range" min="3" max="6" step="0.5" value="4.5" aria-label="Скорость воздуха в магистральном воздуховоде, м/с">
+          <output id="speedOut" for="ctorSpeed">4,5 м/с</output>
+        </div>
+      </section>
+
+      <section class="panel-step" aria-labelledby="stepResult" id="result">
+        <div class="panel-step__head"><span class="step-num step-num--accent">04</span><h2 id="stepResult">Результат расчёта</h2><button class="reset-link" type="button" data-reset>Сбросить</button></div>
+
+        <div class="totals">
+          <div class="total-card total-card--supply"><small><i></i>Приток</small><b><span data-total-supply>—</span><em>м³/ч</em></b></div>
+          <div class="total-card total-card--exhaust"><small><i></i>Вытяжка</small><b><span data-total-exhaust>—</span><em>м³/ч</em></b></div>
+        </div>
+        <div class="balance" id="balanceBox" role="status" aria-live="polite"></div>
+
+        <div class="unit-card">
+          <div class="unit-card__top">
+            <div><small>Рекомендуемая установка</small><b class="unit-card__name" data-unit-name>—</b></div>
+            <span class="unit-card__tag" data-unit-tag>—</span>
+          </div>
+          <div class="unit-card__specs" data-unit-specs></div>
+        </div>
+
+        <div class="eco-card" id="ecoCard"></div>
+
+        <div class="cost-card">
+          <small>Ориентировочный бюджет «под ключ»</small>
+          <b data-cost>—</b>
+          <span data-cost-range></span>
+          <span data-cost-note></span>
+        </div>
+
+        <div class="table-wrap">
+          <table class="result-table">
+            <thead><tr><th>Помещение</th><th>Приток</th><th>Вытяжка</th><th>Воздуховод</th></tr></thead>
+            <tbody id="resultTableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="result-actions">
+          <button class="btn btn--primary" type="button" data-open-modal>Отправить расчёт инженеру <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z"/></svg></button>
+          <button class="btn btn--ghost" type="button" data-print><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6M7 18H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></svg>Печать / PDF</button>
+        </div>
+
+        <p class="panel-disclaimer"><b>Расчёт предварительный.</b> Нормы воздухообмена укрупнённые, оборудование подбирается по типоразмерному ряду, бюджет — оценка «под ключ» ±15 %. Точные параметры определяются по результатам обследования объекта и в проектной документации. Оценка экономии рекуперации: ΔT 22 °C, КПД 0,8, 213 сут, загрузка 0,65, тариф 2 500 ₽/Гкал.</p>
+      </section>
+
+    </div>
+  </div>
+
+  <div class="ctor-stage">
+    <div class="ctor-canvas" id="ctorCanvas"></div>
+    <div class="ctor-loading" id="ctorLoading"><span class="ctor-spinner" aria-hidden="true"></span><span>Строим 3D-модель системы…</span></div>
+    <div class="ctor-fallback" id="ctorFallback" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>
+      <b>3D-модель недоступна</b>
+      <span>Для интерактивной сцены нужен браузер с поддержкой WebGL. Расчёт, таблица помещений, печать и отправка инженеру продолжают работать.</span>
+    </div>
+
+    <div class="ctor-topbar">
+      <div class="ctor-title">
+        <span class="ctor-title__badge" aria-hidden="true">3D</span>
+        <div><h1>3D-модель системы вентиляции</h1><small>Вращайте мышью · колесо — масштаб · правая кнопка — сдвиг</small></div>
+      </div>
+      <div class="ctor-views" role="group" aria-label="Ракурс камеры"><button class="is-active" type="button" data-view="iso">3D-обзор</button><button class="" type="button" data-view="top">Сверху</button><button class="" type="button" data-view="front">Сбоку</button></div>
+    </div>
+
+    <div class="ctor-toggles" role="group" aria-label="Слои 3D-модели"><button class="is-active" type="button" data-toggle="particles" aria-pressed="true" title="Потоки воздуха"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/></svg><span>Потоки воздуха</span></button><button class="is-active" type="button" data-toggle="labels" aria-pressed="true" title="Подписи"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h8l10 10-8 8L3 11V3Z"/><circle cx="7.5" cy="7.5" r="1.4"/></svg><span>Подписи</span></button><button class="is-active" type="button" data-toggle="walls" aria-pressed="true" title="Стены"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg><span>Стены</span></button></div>
+
+    <div class="ctor-legend" aria-hidden="true">
+      <span class="leg-supply"><i></i>Приток</span>
+      <span class="leg-exhaust"><i></i>Вытяжка</span>
+      <span class="leg-both"><i></i>Приток + вытяжка</span>
+      <span class="leg-none"><i></i>Переток</span>
+    </div>
+
+    <div class="ctor-hint" id="ctorHint">Нажмите на помещение в 3D-модели, чтобы выделить его в расчёте</div>
+    <div class="ctor-mobile-summary" data-mobile-summary></div>
+    <div class="v3d-tip" id="v3dTip" hidden></div>
+  </div>
+</main>
+
+<div id="printSheet"></div>
+
+<div class="modal" id="ctorModal" role="dialog" aria-modal="true" aria-labelledby="ctorModalTitle">
+  <div class="modal__dialog">
+    <div class="modal__form-wrap">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div class="modal__head">
+        <h3 id="ctorModalTitle">Отправить расчёт инженеру</h3>
+        <p>Оставьте контакты — инженер бюро проверит расчёт по вашему объекту, уточнит исходные данные и подготовит коммерческое предложение. Выезд на объект в Санкт-Петербурге бесплатный.</p>
+      </div>
+      <div class="modal__summary modal__summary--ctor">
+        <div><small>Объект</small><b data-modal-object>—</b></div>
+        <div><small>Воздухообмен</small><b data-modal-flow>—</b></div>
+        <div><small>Установка</small><b data-modal-unit>—</b></div>
+        <div><small>Ориентировочный бюджет</small><b data-modal-cost>—</b></div>
+      </div>
+      <form id="ctorForm" novalidate>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="ctorName">Ваше имя <span>*</span></label>
+            <input id="ctorName" name="name" type="text" required minlength="2" placeholder="Иван" autocomplete="name">
+            <span class="form-field__error">Укажите имя — не короче 2 символов</span>
+          </div>
+          <div class="form-field">
+            <label for="ctorPhone">Телефон <span>*</span></label>
+            <input id="ctorPhone" name="phone" type="tel" required placeholder="+7 (___) ___-__-__" autocomplete="tel">
+            <span class="form-field__error">Укажите телефон — не менее 10 цифр</span>
+          </div>
+          <div class="form-field form-field--full">
+            <label for="ctorEmail">E-mail</label>
+            <input id="ctorEmail" name="email" type="email" placeholder="name@example.ru" autocomplete="email">
+            <span class="form-field__error">Проверьте адрес электронной почты</span>
+          </div>
+          <div class="form-field form-field--full">
+            <label for="ctorComment">Комментарий</label>
+            <textarea id="ctorComment" name="comment" placeholder="Адрес объекта, пожелания, сроки…"></textarea>
+          </div>
+        </div>
+        <label class="form-consent">
+          <input id="ctorConsent" type="checkbox" name="consent" required>
+          <span class="form-consent__box" aria-hidden="true"></span>
+          <span>Согласен на обработку персональных данных для ответа на заявку <span aria-hidden="true">*</span></span>
+        </label>
+        <div class="form-foot">
+          <button class="btn btn--primary btn--lg" type="submit">Отправить расчёт <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <small>Откроется почтовый клиент с готовым письмом на info@spba2.ru — останется нажать «Отправить». Текст расчёта также сохранится, его можно скопировать.</small>
+        </div>
+        <div class="form-status" id="ctorFormStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="modal__done">
+      <div class="modal__done-title"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.4l2.8 2.8L16.2 9.6"/></svg></span>Расчёт готов к отправке</div>
+      <p class="modal__done-note">Мы открыли почтовый клиент с готовым письмом на info@spba2.ru. Если окно не появилось — скопируйте текст расчёта и отправьте его нам или откройте письмо ещё раз.</p>
+      <pre class="modal__done-text" id="ctorDoneText"></pre>
+      <div class="modal__done-actions">
+        <button class="btn btn--primary btn--sm" type="button" data-modal-copy><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>Скопировать текст</button>
+        <button class="btn btn--ghost btn--sm" type="button" data-modal-reopen><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z"/></svg>Открыть письмо ещё раз</button>
+        <button class="btn btn--ghost btn--sm" type="button" data-modal-close>Закрыть</button>
+      </div>
+      <p class="modal__done-note">Или свяжитесь с нами напрямую: <a href="mailto:info@spba2.ru">info@spba2.ru</a> · <a href="tel:+78122431751">+7 (812) 243-17-51</a></p>
+    </div>
+  </div>
+</div>
+<script src="assets/js/site.js"></script>
+<script src="assets/vendor/three.min.js"></script>
+<script src="assets/js/vent3d.js"></script>
+<script src="assets/js/constructor.js"></script>
+</body>
+</html>

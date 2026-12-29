@@ -1,0 +1,123 @@
+/* ==========================================================================
+   Vent3D — стили 3D-сцены и HTML-подписей поверх неё
+   ========================================================================== */
+.v3d-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  touch-action: none;
+  outline: none;
+}
+
+.v3d-labels {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.v3d-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px 6px 8px;
+  border-radius: 11px;
+  background: rgba(8, 15, 28, 0.84);
+  border: 1px solid rgba(150, 185, 255, 0.22);
+  box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.85);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: #eaf2ff;
+  font-family: var(--font-b, 'Onest', sans-serif);
+  line-height: 1.15;
+  white-space: nowrap;
+  will-change: transform;
+  transition: opacity 0.25s, border-color 0.25s;
+}
+
+.v3d-label__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #6fc6ff;
+  box-shadow: 0 0 8px #6fc6ff;
+  flex-shrink: 0;
+}
+
+.v3d-label__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.v3d-label b {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.v3d-label i {
+  font-style: normal;
+  font-size: 10.5px;
+  font-weight: 500;
+  color: rgba(222, 234, 255, 0.64);
+  line-height: 1.25;
+  font-variant-numeric: tabular-nums;
+}
+
+.v3d-label--exhaust .v3d-label__dot {
+  background: #ff9a4d;
+  box-shadow: 0 0 8px #ff9a4d;
+}
+
+.v3d-label--both .v3d-label__dot {
+  background: #9d8fff;
+  box-shadow: 0 0 8px #9d8fff;
+}
+
+.v3d-label--none {
+  opacity: 0.55;
+  padding: 5px 9px;
+}
+
+.v3d-label--none .v3d-label__dot {
+  background: #7b8aa3;
+  box-shadow: none;
+}
+
+.v3d-label--unit {
+  padding: 8px 12px;
+  border-color: rgba(111, 198, 255, 0.48);
+  background: rgba(10, 23, 44, 0.92);
+}
+
+.v3d-label--unit b {
+  font-family: var(--font-d, 'Unbounded', sans-serif);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.v3d-label--unit .v3d-label__dot {
+  background: #4fe0b6;
+  box-shadow: 0 0 10px #4fe0b6;
+}
+
+/* Когда сцена используется как встроенный мини-превью */
+.v3d-embed .v3d-label {
+  padding: 4px 8px;
+  border-radius: 9px;
+}
+
+.v3d-embed .v3d-label i {
+  display: none;
+}

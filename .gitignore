@@ -1,0 +1,23 @@
+# Артефакты проверок и скриншоты
+_build/shots/
+_build/__pycache__/
+__pycache__/
+*.pyc
+
+# Сырые материалы исследования и вспомогательные дампы (не нужны для сайта)
+_build/*.txt
+_build/*.json
+_build/ctor_*.js
+_build/v3d_*.js
+_build/dump_*.py
+_build/fetch_*.py
+_build/dbg.py
+_build/scan.py
+_build/selmap.py
+_build/shot_test.py
+_build/fix_js.py
+
+# Локальные рабочие файлы
+.DS_Store
+Thumbs.db
+*.log
